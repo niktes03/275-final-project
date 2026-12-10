@@ -1,0 +1,14 @@
+# Dataset: download separately (see README)
+UCI HAR Dataset/
+
+# Python
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+.DS_Store

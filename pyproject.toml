@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "har-hmm"
+version = "0.1.0"
+description = "Unsupervised human activity segmentation on UCI HAR with a from-scratch Gaussian HMM"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Shikha Patel" },
+    { name = "Sakshi Nikte" },
+    { name = "Thomas Evans-Barton" },
+    { name = "Rohan Ganesh" },
+]
+dependencies = [
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "pandas",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "NPY"]
